@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-22T14:12:37.160609",
+  "updated": "2026-11-25T16:54:04.208508",
   "record": {
     "wins": 1,
     "losses": 6,
@@ -35,16 +35,16 @@
       "ts": "2026-11-26T20:30:00"
     },
     {
-      "dateTime": "-",
-      "date": "-",
-      "time": "-",
+      "dateTime": "30/11/2026 20:30",
+      "date": "30/11/2026",
+      "time": "20:30",
       "opponent": "Amino Animo",
       "oppSlug": "amino-anino",
       "ha": "Home",
-      "venue": "",
+      "venue": "Respect Arena FIBA",
       "cat": "W.Development Thessaloniki",
-      "isFuture": false,
-      "ts": null
+      "isFuture": true,
+      "ts": "2026-11-30T20:30:00"
     },
     {
       "dateTime": "-",
