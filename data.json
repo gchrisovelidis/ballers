@@ -1,50 +1,38 @@
 {
-  "updated": "2026-11-28T15:10:59.986769",
+  "updated": "2026-12-02T01:28:37.068152",
   "record": {
     "wins": 2,
-    "losses": 6,
-    "pct": 25
+    "losses": 7,
+    "pct": 22
   },
   "streak": {
-    "type": "win",
+    "type": "loss",
     "count": 1
   },
   "nextGame": {
-    "dateTime": "30/11/2026 20:30",
-    "date": "30/11/2026",
+    "dateTime": "07/12/2026 20:30",
+    "date": "07/12/2026",
     "time": "20:30",
-    "opponent": "Amino Animo",
-    "oppSlug": "amino-anino",
-    "ha": "Home",
-    "venue": "Respect Arena FIBA",
+    "opponent": "Blue Dawgs",
+    "oppSlug": "blue-dawgs",
+    "ha": "Away",
+    "venue": "Ιβανώφειο Κλειστό Γυμναστήριο",
     "cat": "W.Development Thessaloniki",
     "isFuture": true,
-    "ts": "2026-11-30T20:30:00"
+    "ts": "2026-12-07T20:30:00"
   },
   "schedule": [
     {
-      "dateTime": "30/11/2026 20:30",
-      "date": "30/11/2026",
+      "dateTime": "07/12/2026 20:30",
+      "date": "07/12/2026",
       "time": "20:30",
-      "opponent": "Amino Animo",
-      "oppSlug": "amino-anino",
-      "ha": "Home",
-      "venue": "Respect Arena FIBA",
-      "cat": "W.Development Thessaloniki",
-      "isFuture": true,
-      "ts": "2026-11-30T20:30:00"
-    },
-    {
-      "dateTime": "-",
-      "date": "-",
-      "time": "-",
       "opponent": "Blue Dawgs",
       "oppSlug": "blue-dawgs",
       "ha": "Away",
-      "venue": "",
+      "venue": "Ιβανώφειο Κλειστό Γυμναστήριο",
       "cat": "W.Development Thessaloniki",
-      "isFuture": false,
-      "ts": null
+      "isFuture": true,
+      "ts": "2026-12-07T20:30:00"
     },
     {
       "dateTime": "-",
@@ -168,6 +156,17 @@
     }
   ],
   "results": [
+    {
+      "date": "30/11/2026",
+      "opponent": "Amino Animo",
+      "oppSlug": "",
+      "ts": 32,
+      "os": 99,
+      "win": false,
+      "ha": "Home",
+      "cat": "W.Development Thessaloniki",
+      "gameId": "37609"
+    },
     {
       "date": "26/11/2026",
       "opponent": "Magoofyδες",
@@ -301,40 +300,14 @@
       "raw": "Καραγιάννης Ιωά. Δημήτριος",
       "surname": "Καραγιάννης",
       "firstName": "Δημήτριος",
-      "gp": "3",
-      "ppg": "7.7",
-      "rpg": "7",
-      "apg": "1.3",
-      "spg": "1.7",
+      "gp": "4",
+      "ppg": "7",
+      "rpg": "7.5",
+      "apg": "1.8",
+      "spg": "1.8",
       "ftp": "45%",
-      "twop": "29%",
-      "thrp": "20%"
-    },
-    {
-      "raw": "Γκουστίλης Αθα. Γεώργιος",
-      "surname": "Γκουστίλης",
-      "firstName": "Γεώργιος",
-      "gp": "4",
-      "ppg": "6.2",
-      "rpg": "4.2",
-      "apg": "2.5",
-      "spg": "0.5",
-      "ftp": "0%",
-      "twop": "83%",
-      "thrp": "28%"
-    },
-    {
-      "raw": "Πανταλώνας Νικ. Ευάγγελος",
-      "surname": "Πανταλώνας",
-      "firstName": "Ευάγγελος",
-      "gp": "4",
-      "ppg": "6.2",
-      "rpg": "3.5",
-      "apg": "0.8",
-      "spg": "1.5",
-      "ftp": "50%",
-      "twop": "35%",
-      "thrp": "25%"
+      "twop": "26%",
+      "thrp": "21%"
     },
     {
       "raw": "Ανδρεαδάκης Εμμ. Νικόλαος",
@@ -348,6 +321,45 @@
       "ftp": "80%",
       "twop": "29%",
       "thrp": "20%"
+    },
+    {
+      "raw": "Γούλας Ιωά. Τηλέμαχος",
+      "surname": "Γούλας",
+      "firstName": "Τηλέμαχος",
+      "gp": "8",
+      "ppg": "5.8",
+      "rpg": "3.1",
+      "apg": "1.6",
+      "spg": "0.6",
+      "ftp": "43%",
+      "twop": "29%",
+      "thrp": "26%"
+    },
+    {
+      "raw": "Γκουστίλης Αθα. Γεώργιος",
+      "surname": "Γκουστίλης",
+      "firstName": "Γεώργιος",
+      "gp": "5",
+      "ppg": "5.6",
+      "rpg": "3.8",
+      "apg": "2.2",
+      "spg": "0.4",
+      "ftp": "0%",
+      "twop": "38%",
+      "thrp": "23%"
+    },
+    {
+      "raw": "Πανταλώνας Νικ. Ευάγγελος",
+      "surname": "Πανταλώνας",
+      "firstName": "Ευάγγελος",
+      "gp": "5",
+      "ppg": "5.6",
+      "rpg": "3.6",
+      "apg": "1.6",
+      "spg": "1.4",
+      "ftp": "50%",
+      "twop": "24%",
+      "thrp": "25%"
     },
     {
       "raw": "Βράνας Ηλί. Γεώργιος",
@@ -379,52 +391,39 @@
       "raw": "ΠΑΝΟΥΧΟΣ ΑΡΓ. ΝΙΚΟΛΑΟΣ",
       "surname": "Πανουχος",
       "firstName": "Νικολαος",
-      "gp": "1",
+      "gp": "2",
       "ppg": "5",
-      "rpg": "3",
+      "rpg": "2.5",
       "apg": "0",
       "spg": "0",
       "ftp": "0%",
-      "twop": "50%",
-      "thrp": "50%"
-    },
-    {
-      "raw": "Γούλας Ιωά. Τηλέμαχος",
-      "surname": "Γούλας",
-      "firstName": "Τηλέμαχος",
-      "gp": "7",
-      "ppg": "4.9",
-      "rpg": "3",
-      "apg": "1.6",
-      "spg": "0.6",
-      "ftp": "43%",
-      "twop": "31%",
-      "thrp": "19%"
+      "twop": "40%",
+      "thrp": "33%"
     },
     {
       "raw": "Στρατάκης Χρή. Ευστράτιος",
       "surname": "Στρατάκης",
       "firstName": "Ευστράτιος",
-      "gp": "7",
+      "gp": "8",
       "ppg": "4.1",
-      "rpg": "5.1",
-      "apg": "1",
-      "spg": "0.3",
+      "rpg": "4.8",
+      "apg": "0.9",
+      "spg": "0.4",
       "ftp": "38%",
-      "twop": "32%",
+      "twop": "31%",
       "thrp": "0%"
     },
     {
       "raw": "Κρυστάλλης Αθα. Rick",
       "surname": "Κρυστάλλης",
       "firstName": "Rick",
-      "gp": "4",
-      "ppg": "3.5",
-      "rpg": "7",
-      "apg": "0.5",
-      "spg": "0.2",
+      "gp": "5",
+      "ppg": "2.8",
+      "rpg": "5.6",
+      "apg": "0.4",
+      "spg": "0.8",
       "ftp": "0%",
-      "twop": "28%",
+      "twop": "23%",
       "thrp": "0%"
     },
     {
