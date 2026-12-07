@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:27:01.139113",
+  "updated": "2026-12-07T18:40:52.703735",
   "record": {
     "wins": 2,
     "losses": 7,
@@ -9,31 +9,8 @@
     "type": "loss",
     "count": 1
   },
-  "nextGame": {
-    "dateTime": "07/12/2026 20:30",
-    "date": "07/12/2026",
-    "time": "20:30",
-    "opponent": "Blue Dawgs",
-    "oppSlug": "blue-dawgs",
-    "ha": "Away",
-    "venue": "Ιβανώφειο Κλειστό Γυμναστήριο",
-    "cat": "W.Development Thessaloniki",
-    "isFuture": true,
-    "ts": "2026-12-07T20:30:00"
-  },
+  "nextGame": null,
   "schedule": [
-    {
-      "dateTime": "07/12/2026 20:30",
-      "date": "07/12/2026",
-      "time": "20:30",
-      "opponent": "Blue Dawgs",
-      "oppSlug": "blue-dawgs",
-      "ha": "Away",
-      "venue": "Ιβανώφειο Κλειστό Γυμναστήριο",
-      "cat": "W.Development Thessaloniki",
-      "isFuture": true,
-      "ts": "2026-12-07T20:30:00"
-    },
     {
       "dateTime": "-",
       "date": "-",
